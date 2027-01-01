@@ -1,0 +1,348 @@
+
+/* FoodBridge Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faf8;
+    color: #333;
+    line-height: 1.6;
+}
+
+:root {
+    --primary: #218c5a;
+    --dark: #176b45;
+    --light: #e9f7ef;
+    --white: #ffffff;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #222;
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--dark);
+}
+
+/* Containers */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: var(--white);
+    padding: 18px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #333;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: var(--light);
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    margin-bottom: 20px;
+}
+
+/* Forms */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #183d2d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+/* Hero Section Professional Design */
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #e9f7ef, #c8ecd7);
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #176b45;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero .btn {
+    margin-top: 15px;
+    padding: 14px 30px;
+    border-radius: 30px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* About FoodBridge Section */
+
+.about-section {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.about-section h2 {
+    color: #176b45;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-section .btn {
+    border-radius: 25px;
+}
+
+/* FoodBridge Feature Cards */
+
+.container > .card {
+    background: #ffffff;
+    border: 1px solid #e5eee8;
+    border-radius: 14px;
+    padding: 30px 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.container > .card:hover {
+    transform: translateY(-8px);
+    border-color: #218c5a;
+    box-shadow: 0 12px 25px rgba(33, 140, 90, 0.12);
+}
+
+.container > .card h3 {
+    font-size: 21px;
+    color: #176b45;
+    margin-bottom: 12px;
+}
+
+.container > .card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Feature Cards Layout */
+
+.container:has(> .card) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container > .card {
+    flex: 1 1 280px;
+    max-width: 350px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .container:has(> .card) {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container > .card {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Fix How It Works Section */
+
+.container:has(> h2):has(> .card) {
+    display: block;
+}
+
+.container:has(> h2):has(> .card) > h2,
+.container:has(> h2):has(> .card) > p {
+    width: 100%;
+    text-align: center;
+}
+
+.container:has(> h2):has(> .card) > .card {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    max-width: none;
+    margin: 20px 1%;
+}
+
+@media (max-width: 768px) {
+    .container:has(> h2):has(> .card) > .card {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+}
+
+/* Professional Footer */
+
+.footer {
+    background: #153f2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 60px;
+}
+
+.footer p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer p:first-child {
+    font-weight: 600;
+}
+
+.footer p:last-child {
+    color: #c9e8d7;
+}
+
